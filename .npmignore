@@ -1,0 +1,29 @@
+# Source files
+src/
+
+# Test files
+**/*.spec.ts
+**/__tests__/
+coverage/
+jest.config.js
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+
+# Config files
+tsconfig.json
+.gitignore
+.npmrc
+
+# Documentation (README and LICENSE included via files in package.json)
+CONTRIBUTING.md
+CHANGELOG.md
+docs/
+
+# Misc
+*.log
+.DS_Store
+node_modules/
